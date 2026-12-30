@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Kiran Hazara — Web Developer & UI/UX Designer specializing in clean, responsive interfaces built with HTML, CSS, JavaScript, and Bootstrap 5.">
+  <title>Kiran Hazara — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="100" tabindex="0">
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top kh-navbar" aria-label="Primary navigation">
+    <div class="container">
+      <a class="navbar-brand kh-brand" href="#home">
+        Kiran Hazara<span class="kh-brand-dot">.</span>
+      </a>
+
+      <button class="navbar-toggler kh-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu" aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item">
+            <a class="nav-link kh-nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link kh-nav-link" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link kh-nav-link" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link kh-nav-link" href="#journey">Journey</a>
+          </li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a class="btn kh-btn-dark btn-sm px-4 py-2" href="#contact">Hire Me</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section id="home" class="kh-hero d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 reveal">
+            <div class="kh-status-pill mb-4">
+              <span class="kh-status-dot" aria-hidden="true"></span>
+              Available for freelance &amp; full-time roles
+            </div>
+
+            <h1 class="kh-hero-title mb-3">
+              Hi, I'm <span class="kh-serif-accent">Kiran Hazara</span><span class="text-pink">.</span>
+            </h1>
+            <p class="kh-hero-role mb-4">
+              Frontend Developer <span class="kh-divider-dot">•</span> UI/UX Designer
+            </p>
+            <p class="kh-hero-lead mb-4">
+              I craft neat, responsive, and user-focused web experiences using
+              <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, and
+              <strong>Bootstrap 5</strong> — turning simple ideas into clean digital products.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-5">
+              <a href="#projects" class="btn kh-btn-dark">
+                View My Work <i class="bi bi-arrow-right ms-1"></i>
+              </a>
+              <a href="#contact" class="btn kh-btn-pink-outline">
+                Get in Touch
+              </a>
+            </div>
+
+            <div class="d-flex align-items-center gap-3">
+              <span class="kh-social-label">Connect</span>
+              <span class="kh-social-line" aria-hidden="true"></span>
+              <div class="d-flex gap-2">
+                <!-- Replace # with your actual profile URLs -->
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="kh-social-btn" aria-label="GitHub">
+                  <i class="bi bi-github"></i>
+                </a>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="kh-social-btn" aria-label="LinkedIn">
+                  <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="mailto:kiran.hazara@example.com" class="kh-social-btn" aria-label="Email">
+                  <i class="bi bi-envelope"></i>
+                </a>
+                <a href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" class="kh-social-btn" aria-label="Dribbble">
+                  <i class="bi bi-dribbble"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Monogram Frame (swap with your own photo when ready) -->
+          <div class="col-lg-5 reveal">
+            <div class="kh-hero-card-wrap mx-auto">
+              <div class="kh-hero-accent-shape" aria-hidden="true"></div>
+
+              <div class="kh-hero-portrait-card">
+                <!-- To use a real photo, replace the div.kh-monogram-block below with:
+                     <img src="assets/images/profile.jpg" alt="Kiran Hazara" class="img-fluid w-100 h-100 object-fit-cover rounded-4"> -->
+                <div class="kh-monogram-block">
+                  <div class="kh-monogram-ring" aria-hidden="true"></div>
+                  <span class="kh-monogram-initials">KH</span>
+                  <span class="kh-monogram-caption">DESIGN &amp; CODE</span>
+                </div>
+
+                <div class="kh-floating-chip kh-chip-top">
+                  <span class="kh-chip-icon"><i class="bi bi-layout-text-window-reverse"></i></span>
+                  <div>
+                    <div class="kh-chip-title">Responsive UI</div>
+                    <div class="kh-chip-sub">Mobile-first grids</div>
+                  </div>
+                </div>
+
+                <div class="kh-floating-chip kh-chip-bottom">
+                  <span class="kh-chip-icon kh-chip-icon-dark"><i class="bi bi-stars"></i></span>
+                  <div>
+                    <div class="kh-chip-title">Clean Code</div>
+                    <div class="kh-chip-sub">Bootstrap 5 &amp; JS</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section id="about" class="kh-section kh-section-blush">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-6 reveal">
+            <span class="kh-eyebrow">About Me</span>
+            <h2 class="kh-section-title mb-4">
+              Simple design, thoughtful details, and <span class="kh-serif-accent">responsive</span> code.
+            </h2>
+            <p class="kh-text mb-3">
+              I'm <strong>Kiran Hazara</strong>, a passionate frontend developer and UI/UX enthusiast
+              who believes great websites feel effortless to use. I focus on clear visual hierarchy,
+              accessible layouts, and smooth interactions across every screen size.
+            </p>
+            <p class="kh-text mb-4">
+              Whether building a personal portfolio, landing page, or multi-page business site,
+              I aim for neat, maintainable HTML, CSS, JavaScript, and Bootstrap 5 code that brings
+              ideas to life cleanly.
+            </p>
+
+            <a href="#contact" class="kh-text-link">
+              Let's build something together <i class="bi bi-arrow-up-right"></i>
+            </a>
+          </div>
+
+          <div class="col-lg-6 reveal">
+            <div class="row g-3 mb-4">
+              <div class="col-4">
+                <div class="kh-stat-card">
+                  <div class="kh-stat-num">12+</div>
+                  <div class="kh-stat-label">Projects</div>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="kh-stat-card">
+                  <div class="kh-stat-num">100%</div>
+                  <div class="kh-stat-label">Responsive</div>
+                </div>
+              </div>
+              <div class="col-4">
+                <div class="kh-stat-card">
+                  <div class="kh-stat-num">2+</div>
+                  <div class="kh-stat-label">Years Learning</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="kh-info-panel">
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <div class="kh-info-key">Name</div>
+                  <div class="kh-info-val">Kiran Hazara</div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="kh-info-key">Focus</div>
+                  <div class="kh-info-val">Frontend &amp; UI/UX</div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="kh-info-key">Core Stack</div>
+                  <div class="kh-info-val">HTML, CSS, JS, Bootstrap 5</div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="kh-info-key">Availability</div>
+                  <div class="kh-info-val text-pink fw-semibold">Open to Work</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS ==================== -->
+    <section id="skills" class="kh-section">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-5 reveal">
+          <div class="col-lg-6">
+            <span class="kh-eyebrow">What I Do</span>
+            <h2 class="kh-section-title mb-0">
+              Skills &amp; <span class="kh-serif-accent">capabilities</span>
+            </h2>
+          </div>
+          <div class="col-lg-5 mt-3 mt-lg-0">
+            <p class="kh-text mb-0">
+              Focused on the essentials that make modern websites fast, balanced, and easy to navigate.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+          <div class="col-md-4 reveal">
+            <div class="kh-skill-card h-100">
+              <div class="kh-icon-box mb-4">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <h3 class="kh-card-title mb-2">Frontend Development</h3>
+              <p class="kh-card-text mb-4">
+                Semantic markup, clean CSS architecture, and interactive JavaScript features built for clarity and maintainability.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mt-auto">
+                <span class="kh-pill">HTML5</span>
+                <span class="kh-pill">CSS3</span>
+                <span class="kh-pill">JavaScript</span>
+                <span class="kh-pill">DOM API</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 reveal">
+            <div class="kh-skill-card h-100">
+              <div class="kh-icon-box mb-4">
+                <i class="bi bi-grid-1x2"></i>
+              </div>
+              <h3 class="kh-card-title mb-2">Responsive UI Systems</h3>
+              <p class="kh-card-text mb-4">
+                Mobile-first layouts using Bootstrap 5 grid, flexible utilities, and smooth breakpoint transitions from phone to desktop.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mt-auto">
+                <span class="kh-pill">Bootstrap 5</span>
+                <span class="kh-pill">Flexbox</span>
+                <span class="kh-pill">CSS Grid</span>
+                <span class="kh-pill">Mobile-First</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 reveal">
+            <div class="kh-skill-card h-100">
+              <div class="kh-icon-box mb-4">
+                <i class="bi bi-palette"></i>
+              </div>
+              <h3 class="kh-card-title mb-2">UI/UX Design</h3>
+              <p class="kh-card-text mb-4">
+                Balanced color palettes, readable typography, accessible contrast, and wireframes that keep the user experience simple.
+              </p>
+              <div class="d-flex flex-wrap gap-2 mt-auto">
+                <span class="kh-pill">Wireframing</span>
+                <span class="kh-pill">Figma</span>
+                <span class="kh-pill">Typography</span>
+                <span class="kh-pill">Accessibility</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clean Tech Strip -->
+        <div class="kh-stack-bar reveal">
+          <div class="kh-stack-label">Core Toolkit</div>
+          <div class="d-flex flex-wrap gap-2 gap-md-3 justify-content-lg-end">
+            <span class="kh-stack-item"><i class="bi bi-filetype-html"></i> HTML5</span>
+            <span class="kh-stack-item"><i class="bi bi-filetype-css"></i> CSS3</span>
+            <span class="kh-stack-item"><i class="bi bi-filetype-js"></i> JavaScript</span>
+            <span class="kh-stack-item"><i class="bi bi-bootstrap"></i> Bootstrap 5</span>
+            <span class="kh-stack-item"><i class="bi bi-git"></i> Git &amp; GitHub</span>
+            <span class="kh-stack-item"><i class="bi bi-phone"></i> Responsive UX</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="projects" class="kh-section kh-section-blush">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-4 reveal">
+          <div class="col-lg-6">
+            <span class="kh-eyebrow">Selected Work</span>
+            <h2 class="kh-section-title mb-0">
+              Featured <span class="kh-serif-accent">projects</span>
+            </h2>
+          </div>
+
+          <div class="col-lg-6 mt-3 mt-lg-0">
+            <div class="kh-filter-group d-flex flex-wrap gap-2 justify-content-lg-end" role="tablist" aria-label="Filter projects">
+              <button type="button" class="kh-filter-btn active" data-filter="all">All</button>
+              <button type="button" class="kh-filter-btn" data-filter="web">Web Dev</button>
+              <button type="button" class="kh-filter-btn" data-filter="bootstrap">Bootstrap 5</button>
+              <button type="button" class="kh-filter-btn" data-filter="uiux">UI/UX</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="kh-text-sm text-muted mb-4 reveal">
+          Sample projects showcasing layout and interaction patterns — easily swap titles, descriptions, and links in <code>assets/js/main.js</code>.
+        </p>
+
+        <!-- Cards rendered cleanly by JavaScript -->
+        <div class="row g-4" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== JOURNEY ==================== -->
+    <section id="journey" class="kh-section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4 reveal">
+            <span class="kh-eyebrow">Journey</span>
+            <h2 class="kh-section-title mb-3">
+              Experience &amp; <span class="kh-serif-accent">education</span>
+            </h2>
+            <p class="kh-text mb-0">
+              A quick snapshot of my learning path, design milestones, and frontend work. Update these entries anytime to match your resume.
+            </p>
+          </div>
+
+          <div class="col-lg-8 reveal">
+            <div class="kh-timeline">
+              <div class="kh-timeline-item">
+                <span class="kh-timeline-dot" aria-hidden="true"></span>
+                <div class="kh-timeline-card">
+                  <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                    <h3 class="kh-card-title mb-0">Freelance Frontend Developer</h3>
+                    <span class="kh-timeline-date">2025 — Present</span>
+                  </div>
+                  <div class="kh-timeline-org mb-2">Independent / Remote</div>
+                  <p class="kh-card-text mb-0">
+                    Designing and building responsive landing pages, personal portfolios, and small business websites using HTML, CSS, JavaScript, and Bootstrap 5.
+                  </p>
+                </div>
+              </div>
+
+              <div class="kh-timeline-item">
+                <span class="kh-timeline-dot" aria-hidden="true"></span>
+                <div class="kh-timeline-card">
+                  <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                    <h3 class="kh-card-title mb-0">UI/UX &amp; Web Design Projects</h3>
+                    <span class="kh-timeline-date">2024 — 2025</span>
+                  </div>
+                  <div class="kh-timeline-org mb-2">Self-Directed &amp; Collaborative Work</div>
+                  <p class="kh-card-text mb-0">
+                    Created clean interface concepts, component layouts, and interactive prototypes focused on accessibility, simplicity, and mobile responsiveness.
+                  </p>
+                </div>
+              </div>
+
+              <div class="kh-timeline-item">
+                <span class="kh-timeline-dot" aria-hidden="true"></span>
+                <div class="kh-timeline-card">
+                  <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                    <h3 class="kh-card-title mb-0">Web Development Foundations</h3>
+                    <span class="kh-timeline-date">2023 — 2024</span>
+                  </div>
+                  <div class="kh-timeline-org mb-2">Coursework &amp; Certification</div>
+                  <p class="kh-card-text mb-0">
+                    Built a strong foundation in semantic HTML5, modern CSS styling, responsive Bootstrap grids, and core JavaScript interactivity.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section id="contact" class="kh-section pt-0">
+      <div class="container">
+        <div class="kh-contact-shell reveal">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-5">
+              <span class="kh-eyebrow kh-eyebrow-light">Get in Touch</span>
+              <h2 class="kh-section-title text-white mb-3">
+                Let's work on something <span class="kh-serif-accent text-pink-soft">clean</span> together.
+              </h2>
+              <p class="kh-contact-lead mb-4">
+                Have a project idea, freelance inquiry, or collaboration in mind? Send a message or reach out directly via email.
+              </p>
+
+              <div class="kh-email-box mb-4">
+                <div>
+                  <div class="kh-email-label">Direct Email</div>
+                  <a href="mailto:kiran.hazara@example.com" class="kh-email-value" id="emailText">kiran.hazara@example.com</a>
+                </div>
+                <button type="button" class="btn kh-copy-btn" id="copyEmailBtn" aria-label="Copy email address">
+                  <i class="bi bi-copy"></i> <span>Copy</span>
+                </button>
+              </div>
+
+              <div class="d-flex gap-2">
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="kh-social-btn kh-social-btn-dark" aria-label="GitHub">
+                  <i class="bi bi-github"></i>
+                </a>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="kh-social-btn kh-social-btn-dark" aria-label="LinkedIn">
+                  <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" class="kh-social-btn kh-social-btn-dark" aria-label="Dribbble">
+                  <i class="bi bi-dribbble"></i>
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-7">
+              <div class="kh-form-card">
+                <form id="contactForm" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="senderName" class="form-label kh-label">Your Name</label>
+                      <input type="text" class="form-control kh-input" id="senderName" placeholder="e.g. Ayesha Khan" required>
+                      <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="senderEmail" class="form-label kh-label">Email Address</label>
+                      <input type="email" class="form-control kh-input" id="senderEmail" placeholder="you@example.com" required>
+                      <div class="invalid-feedback">Please enter a valid email address.</div>
+                    </div>
+                    <div class="col-12">
+                      <label for="senderSubject" class="form-label kh-label">Subject</label>
+                      <input type="text" class="form-control kh-input" id="senderSubject" placeholder="Portfolio website, UI design, etc." required>
+                      <div class="invalid-feedback">Please include a brief subject.</div>
+                    </div>
+                    <div class="col-12">
+                      <label for="senderMessage" class="form-label kh-label">Message</label>
+                      <textarea class="form-control kh-input" id="senderMessage" rows="4" placeholder="Tell me about your project..." required></textarea>
+                      <div class="invalid-feedback">Please write a short message.</div>
+                    </div>
+                    <div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-3 pt-1">
+                      <button type="submit" class="btn kh-btn-pink px-4 py-2">
+                        Send Message <i class="bi bi-send ms-1"></i>
+                      </button>
+                      <small class="text-muted">Demo form — connect Formspree or EmailJS to receive emails.</small>
+                    </div>
+                  </div>
+                </form>
+
+                <div id="formAlert" class="kh-form-success d-none mt-3" role="status">
+                  <i class="bi bi-check-circle-fill me-2"></i>
+                  <span id="formAlertText">Thank you! Your message has been prepared.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="kh-footer">
+    <div class="container">
+      <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+        <div class="kh-brand">
+          Kiran Hazara<span class="kh-brand-dot">.</span>
+        </div>
+
+        <ul class="list-inline mb-0 d-flex gap-4 small">
+          <li class="list-inline-item m-0"><a href="#about" class="kh-footer-link">About</a></li>
+          <li class="list-inline-item m-0"><a href="#skills" class="kh-footer-link">Skills</a></li>
+          <li class="list-inline-item m-0"><a href="#projects" class="kh-footer-link">Projects</a></li>
+          <li class="list-inline-item m-0"><a href="#contact" class="kh-footer-link">Contact</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-3">
+          <span class="small text-muted">&copy; <span id="currentYear">2026</span> Kiran Hazara</span>
+          <a href="#home" class="kh-top-btn" aria-label="Back to top">
+            <i class="bi bi-arrow-up"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT DETAIL MODAL ==================== -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content kh-modal-content">
+        <div class="modal-header border-0 pb-0">
+          <span class="kh-pill" id="modalCategory">Category</span>
+          <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body pt-3 pb-4 px-4">
+          <div id="modalPreview" class="kh-modal-preview mb-4"></div>
+          <h3 class="kh-modal-title mb-2" id="projectModalLabel">Project Title</h3>
+          <p class="kh-text mb-4" id="modalDescription"></p>
+
+          <div class="row g-4 mb-4">
+            <div class="col-md-7">
+              <div class="kh-info-key mb-2">Key Highlights</div>
+              <ul class="kh-feature-list mb-0" id="modalFeatures"></ul>
+            </div>
+            <div class="col-md-5">
+              <div class="kh-info-key mb-2">Role &amp; Year</div>
+              <div class="kh-info-val mb-3" id="modalMeta"></div>
+              <div class="kh-info-key mb-2">Tech Stack</div>
+              <div class="d-flex flex-wrap gap-2" id="modalTags"></div>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2 pt-2 border-top">
+            <a href="#" id="modalLiveLink" target="_blank" rel="noopener noreferrer" class="btn kh-btn-dark btn-sm px-4 py-2">
+              Live Preview <i class="bi bi-box-arrow-up-right ms-1"></i>
+            </a>
+            <a href="#" id="modalCodeLink" target="_blank" rel="noopener noreferrer" class="btn kh-btn-pink-outline btn-sm px-4 py-2">
+              <i class="bi bi-github me-1"></i> Source Code
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
